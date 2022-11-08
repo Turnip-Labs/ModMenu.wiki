@@ -44,4 +44,4 @@ Replace the version with the latest version, which you can find below.
   }
   ```
     - Features
-        - Mods can provide a Screen factory to provide a custom config screen to open with the config button. Implement the `getConfigScreenFactory` method in your API implementation.
+        - Mods can provide a Screen factory to provide a custom config screen to open with the config button, and can also attach custom badges. Implement the `getConfigScreenFactory` method in your API implementation.
