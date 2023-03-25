@@ -15,7 +15,7 @@ dependencies {
     modImplementation "com.github.Turnip-Labs:ModMenu:<VERSION>"
 }
 ```
-Replace the version with the latest version, which you can find below.
+Replace `<VERSION>` with the latest version, which you can find below.
 
 [![](https://jitpack.io/v/Turnip-Labs/ModMenu.svg)](https://jitpack.io/#Turnip-Labs/ModMenu)
 
