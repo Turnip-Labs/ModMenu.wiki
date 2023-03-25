@@ -1,6 +1,6 @@
 ##### Welcome to the Mod Menu (BTA Port) wiki!
 
-This is a port of Mod Menu to BTA.
+This is a port of Mod Menu to Better than Adventure! mod.
 
 For users, you may want to view [the installation guide](https://github.com/Turnip-Labs/ModMenu/wiki/Installation-on-Better-than-Adventure).
 
