@@ -22,12 +22,11 @@ Replace `<VERSION>` with the latest version, which you can find below.
 #### Usage
 
 - The icon comes from the icon specified in your fabric.mod.json (as per the spec)
-- Clientside-only, deprecated and API badges are defined as custom objects in your `fabric.mod.json` as such:
+- ~~Clientside-only~~ (Client mods are now detected according to the mod environment specified in `fabric.mod.json`, and thus this option is deprecated, but still used for backwards compatibility), deprecated and API badges are defined as custom objects in your `fabric.mod.json` as such:
   ```json
   "custom": {
       "modmenu:api": true,
       "modmenu:deprecated": true,
-      "modmenu:clientsideOnly": true
   }
   ```
 - Mod parenting is used to display a mod as a child of another one. This is meant to be used for mods divided into different modules. The following element in a `fabric.mod.json` will define the mod as a child of the mod 'flamingo':
